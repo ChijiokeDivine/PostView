@@ -5,7 +5,7 @@ Stop taking screenshots of websites and wishing the headline was different or th
 You can edit any text, move things around, and fix crappy landing pages in real time before you show them to a client or post them on socials.
 
 ### See it in action
-[Watch the demo on X](https://x.com/i/status/1947870931319460238)
+[![Watch the demo on X](https://github.com/user-attachments/assets/fe4a2ebb-1f95-47a9-a77c-2d50f22497b2)](https://x.com/i/status/1947870931319460238)
 
 ---
 
