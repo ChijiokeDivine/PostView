@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "PostView",
+  "version": "1.0",
+  "description": "A beautiful floating button to toggle webpage editability.",
+  "icons": {
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"]
+} 
